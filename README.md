@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">💬Desenvolvedor Front-End com conhecimento intermediário em Back-End.<br><br>Tenho 21 anos e sou residente em Jundiaí/SP, atualmente cursando o último ano em Ciência da Computação (Bacharelado).</p>
+<p align="left">Hoje sou analista com foco em IA Aplicada, desenvolvimento e integrações de soluções com ferramentas backend. <br> Me formei no ínicio de 2026 garantindo diploma bacharel de Ciência da Computação e agora estou concluíndo Pós-Graduação em Inteligência Artificial e Machine Learning <br></br> Bem-vindo ao meu mundo e as minhas ideias que as vezes nem fazem sentido rs</p>
 
 ###
 
